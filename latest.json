@@ -1,10 +1,10 @@
 {
-  "version": "0.10.1",
-  "url": "https://github.com/2LGH/tu3d/releases/download/v0.10.1/web-0.10.1.zip",
-  "sha256": "0fec55a0f798e60292675b5a5c67efb9f3cd5c0c321a7a90c0938f933b707fb1",
-  "notes": "El actualizador ya está listo para el cambio de nombre de la cuenta (2LGH/tu3d): busca las novedades en varios lugares y usa el primero que responde. Si hace falta un APK nuevo, el aviso trae el botón para descargarlo.",
+  "version": "0.11.0",
+  "url": "https://github.com/2LGH/tu3d/releases/download/v0.11.0/web-0.11.0.zip",
+  "sha256": "1ad44698fff3f1dffbde136bf4e4dbb27eb32f734feb637f2a61af98ac89d08a",
+  "notes": "Importar STL, OBJ, 3MF, PLY, OFF, AMF y GLB/glTF (con reparación y unidades) · Candado en el cubo de vista para bloquear la rotación · En la PC, panel flotante de medidas con 📌 y esquina para cambiar el tamaño",
   "minNativeVersion": "0.4.0",
   "repo": "2LGH/tu3d",
-  "file": "web-0.10.1.zip",
+  "file": "web-0.11.0.zip",
   "apk": "https://github.com/2LGH/tu3d/releases/download/apk/TU3D.apk"
 }

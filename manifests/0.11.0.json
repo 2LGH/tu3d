@@ -1,0 +1,10 @@
+{
+  "version": "0.11.0",
+  "url": "https://github.com/2LGH/tu3d/releases/download/v0.11.0/web-0.11.0.zip",
+  "sha256": "1ad44698fff3f1dffbde136bf4e4dbb27eb32f734feb637f2a61af98ac89d08a",
+  "notes": "Importar STL, OBJ, 3MF, PLY, OFF, AMF y GLB/glTF (con reparación y unidades) · Candado en el cubo de vista para bloquear la rotación · En la PC, panel flotante de medidas con 📌 y esquina para cambiar el tamaño",
+  "minNativeVersion": "0.4.0",
+  "repo": "2LGH/tu3d",
+  "file": "web-0.11.0.zip",
+  "apk": "https://github.com/2LGH/tu3d/releases/download/apk/TU3D.apk"
+}
