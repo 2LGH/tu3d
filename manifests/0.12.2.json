@@ -1,0 +1,10 @@
+{
+  "version": "0.12.2",
+  "url": "https://github.com/2LGH/tu3d/releases/download/v0.12.2/web-0.12.2.zip",
+  "sha256": "b68839f921a83cca65898b83ebca7b8f09623df4e7b05bd765354a8e355e6658",
+  "notes": "Android: el selector de Importar ya deja elegir archivos .stl, .3mf, .obj y .gcode · Si Android entrega un archivo sin extensión, el formato se reconoce por su contenido · Nueva APK 0.12.2: 'Abrir con TU3D' y 'Compartir con TU3D' para STL, OBJ, 3MF, PLY, OFF, AMF, GLB/glTF y G-code",
+  "minNativeVersion": "0.4.0",
+  "repo": "2LGH/tu3d",
+  "file": "web-0.12.2.zip",
+  "apk": "https://github.com/2LGH/tu3d/releases/download/apk/TU3D.apk"
+}
