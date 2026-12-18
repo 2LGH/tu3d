@@ -1,10 +1,10 @@
 {
-  "version": "0.11.0",
-  "url": "https://github.com/2LGH/tu3d/releases/download/v0.11.0/web-0.11.0.zip",
-  "sha256": "1ad44698fff3f1dffbde136bf4e4dbb27eb32f734feb637f2a61af98ac89d08a",
-  "notes": "Importar STL, OBJ, 3MF, PLY, OFF, AMF y GLB/glTF (con reparación y unidades) · Candado en el cubo de vista para bloquear la rotación · En la PC, panel flotante de medidas con 📌 y esquina para cambiar el tamaño",
+  "version": "0.12.0",
+  "url": "https://github.com/2LGH/tu3d/releases/download/v0.12.0/web-0.12.0.zip",
+  "sha256": "b3b8429e772892c527e1f6e3708828d6f7adb38947a79c6809e9fbb24bcd0ef6",
+  "notes": "Laminador FDM estilo Cura con vista previa 3D · Perfiles guardables de impresora, material e impresión · Conexión Ender 3 y Marlin por USB OTG (Android) y Web Serial (PC) con detección M115 y subida a SD",
   "minNativeVersion": "0.4.0",
   "repo": "2LGH/tu3d",
-  "file": "web-0.11.0.zip",
+  "file": "web-0.12.0.zip",
   "apk": "https://github.com/2LGH/tu3d/releases/download/apk/TU3D.apk"
 }
