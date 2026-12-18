@@ -1,0 +1,10 @@
+{
+  "version": "0.12.3",
+  "url": "https://github.com/2LGH/tu3d/releases/download/v0.12.3/web-0.12.3.zip",
+  "sha256": "1f0ddf9819a25bc8d0f71bc35165c48e3ed8b53d5934acc43f6be5bb587d870e",
+  "notes": "Proyecto › ⬆ Abrir ahora también abre mallas STL, OBJ, 3MF, PLY, OFF, AMF y GLB/glTF (van al diálogo de Importar) y archivos .gcode (van al panel de impresión), en vez de rechazarlos como inválidos · Si el archivo no se reconoce, muestra un mensaje claro",
+  "minNativeVersion": "0.4.0",
+  "repo": "2LGH/tu3d",
+  "file": "web-0.12.3.zip",
+  "apk": "https://github.com/2LGH/tu3d/releases/download/apk/TU3D.apk"
+}
