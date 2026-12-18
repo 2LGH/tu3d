@@ -1,0 +1,10 @@
+{
+  "version": "0.12.1",
+  "url": "https://github.com/2LGH/tu3d/releases/download/v0.12.1/web-0.12.1.zip",
+  "sha256": "61924b5e3e310c70683b2f4cd2f300d981a234512a42610418ecbbb5ec5df42d",
+  "notes": "Panel de Escalar: medidas X/Y/Z en mm, escala en % por eje o uniforme, proporcional (candado) y 100 % · Las medidas cambian en vivo mientras arrastrás el gizmo de escala, con un solo paso en el Historial al soltar · Escalar también funciona con varias piezas",
+  "minNativeVersion": "0.4.0",
+  "repo": "2LGH/tu3d",
+  "file": "web-0.12.1.zip",
+  "apk": "https://github.com/2LGH/tu3d/releases/download/apk/TU3D.apk"
+}
